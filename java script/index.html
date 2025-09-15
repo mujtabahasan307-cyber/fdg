@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+   <img src="Cover.jpg"alt="ferari" id="myimg" width="300" height="300"> <br>
+   <label for="" >Model:</label>
+   <input type="text" id="mode" value="ford car" readonly="readonly">
+   <input type="button" value="change"onclick="change()">
+   <script>
+    function change(){
+        let imgtext= document.getElementById("myimg").alt;
+        if (imgtext == "ford"){
+            document.getElementById("myimg").src= "download.jpg";
+            document.getElementById("myimg").alt= "ferari";
+            document.getElementById("mode").value="ferari car";
+        } else{
+            document.getElementById("myimg").src="Cover.jpg";
+            document.getElementById("myimg").alt="ford";
+            document.getElementById("mode").value="ford car";
+        }
+    }
+
+   </script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Shapes</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+    canvas {
+      border: 2px solid #333;
+      background: white;
+    }
+  </style>
+</head>
+<body>
+  
+  <canvas id="myCanvas" width="400" height="300"></canvas>
+
+  <script>
+    // Get canvas and context
+    const canvas = document.getElementById("myCanvas");
+    const ctx = canvas.getContext("2d");
+
+    // ===== Functions to Draw Shapes =====
+    function drawRectangle(x, y, width, height, color) {
+      ctx.fillStyle = color;
+      ctx.fillRect(x, y, width, height);
+    }
+
+    function drawCircle(x, y, radius, color) {
+      ctx.beginPath();
+      ctx.arc(x, y, radius, 0, 2 * Math.PI);
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
+
+    function drawLine(x1, y1, x2, y2, color, lineWidth = 1) {
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = lineWidth;
+      ctx.stroke();
+    }
+
+    // ===== Draw Shapes on Canvas =====
+    drawRectangle(50, 50, 100, 100, "blue");
+    drawCircle(200, 150, 40, "green");
+    drawLine(10, 10, 200, 200, "red", 3);
+  </script>
+
+</body>
+</html>

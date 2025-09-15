@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload = "checkSupport()">
+
+    <script>
+
+        function checkSupport() {
+            if (('sessionStorage'in window) && window['sessionStorage'] !== null) {
+                sessionStorage.setItem('name','Maryam');
+                alert("name is: "+sessionStorage.getItem('name'));
+                return;
+            }
+
+                //alert("Your browser does not support Web Storage.");
+            }
+        
+    </script>
+    
+</body>
+</html>
+<body>
+    <form action="webStorage.html"method = "get">
+        <input type="text"id ="username">
+       
+    </form>    
+
+    <button onclick="checkSupport()">Session Storage</button>
+    <button onclick="localStore()">localStorage</button>
+    <script>
+        function checkSupport() {
+            if (('sessionStorage'in window) && window['sessionStorage'] !== null) {
+                sessionStorage.setItem('name','Maryam');
+                alert("name is: "+sessionStorage.getItem('name'));
+                return;
+            }
+        }
+        function localStore() {
+            if (('localStorage'in window) && window['localStorage'] !== null) {
+                let uname= document.getElementById('username').value;
+                localStorage.setItem('username',uname);
+                alert("username saved in local storage:" + uname );
+            }
+            else{
+                alert("Your browser does not support local Storage.");
+            }
+        }
+    </script>
+</body>

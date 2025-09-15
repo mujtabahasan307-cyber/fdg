@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Add Event Listner</h2>
+    <img src="Cover.jpg" alt="ford" id="myimg" width="300" height="300" id="myimage">
+    <button id="mybutton">Click Me</button><button>
+<script>
+    function hello(){
+        alert("hello");
+    }
+    let x= document.getElementById("mybutton");
+    x.addEventListener("click",hello);
+    // let y= document.getElementById("mybutton");
+    // y.addEventListener("click",() =>{
+    //     alert("hello");
+    // })
+    let img=document.getElementById("myimg");
+    img.addEventListener("mouseover",()=>{
+        img.style.border="5px solid red";
+    });
+    img.addEventListener("mouseout",()=>{
+        img.style.border="none";
+    });
+    
+
+</script>
+</body>
+</html>
